@@ -23,8 +23,8 @@ setup(
         (os.path.join('share', package_name, 'config', 'rviz'),
             glob('config/rviz/*.rviz')),
 
-        (os.path.join('share', package_name, 'config', 'controller'),
-            glob('config/controller/*.yaml')),
+        (os.path.join('share', package_name, 'config', 'controllers'),
+            glob('config/controllers/*.yaml')),
     ],
     install_requires=['setuptools'],
     zip_safe=True,
